@@ -4,7 +4,7 @@
 
 patrimon.io Lite è un'applicazione locale per organizzare conti, carte, risparmi, investimenti, crediti e debiti e seguirne l'evoluzione nel tempo. Si usa dal browser: il programma e i dati rimangono sul computer, senza account online e senza collegamento alla banca.
 
-> **Stato del progetto:** versione 0.x, in preparazione alla distribuzione. Al momento non è ancora stata pubblicata una release. Le istruzioni seguenti si applicano quando i pacchetti saranno disponibili.
+> **Stato del progetto:** versione 0.x (anteprima). La prima release pubblica Windows è `v0.1.1`; per le nuove installazioni scarica sempre l'[ultima release](https://github.com/David3-dev/patrimon.io-lite-releases/releases/latest). Il canale degli aggiornamenti usa un manifesto firmato. La compatibilità con i singoli dispositivi mobili è ancora da collaudare.
 
 ## Cosa puoi fare
 
@@ -28,7 +28,7 @@ La panoramica mostra una stima basata sui dati disponibili: non è il saldo uffi
 
 ## Scaricare e installare
 
-Quando sarà disponibile, scarica l'ultima versione dalla [pagina delle release](https://github.com/David3-dev/patrimon.io-lite-releases/releases).
+Scarica l'ultima versione dalla [pagina delle release](https://github.com/David3-dev/patrimon.io-lite-releases/releases/latest).
 
 ### Setup consigliato
 
@@ -83,7 +83,7 @@ Il controllo degli aggiornamenti contatta GitHub **solo su richiesta**, senza in
 
 ## Aggiornamenti
 
-Nelle versioni predisposte per gli aggiornamenti firmati:
+La release `0.1.1` è predisposta per gli aggiornamenti firmati. Quando è pubblicata una versione successiva:
 
 1. Crea un backup dalla pagina **Dati**.
 2. Apri **Impostazioni → Aggiornamenti** e seleziona **Controlla gli aggiornamenti**. In alternativa scrivi `aggiorna` nella finestra di controllo.
