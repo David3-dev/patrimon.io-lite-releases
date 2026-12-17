@@ -2,6 +2,12 @@
 
 Novità delle versioni di patrimon.io Lite per Windows, dalla più recente.
 
+## [0.3.1] - 2026-12-17
+
+### Aggiunto
+
+- **Password dimenticata nel pacchetto Windows** (OQ-29): la finestra di controllo ha il comando `password` (`p`), che dopo conferma ferma l'app, rimuove la password di un profilo non cifrato, chiude le sessioni, registra l'audit e riavvia l'app per impostarne una nuova. Prima l'unico modo era `npm run auth:reset`, assente dal pacchetto installato. Un profilo cifrato è rifiutato (resta la chiave di recupero). Nessuna migrazione.
+
 ## [0.3.0] - 2026-12-17
 
 ### Aggiunto
